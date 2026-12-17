@@ -1,0 +1,323 @@
+{
+  "previousPackageId": "com.codingriver.fog-of-war",
+  "packageId": "com.codingriver.fogofwar",
+  "guidGeneration": "UnityEditor.GUID.Generate",
+  "assetMappings": [
+    {
+      "oldGuid": "49e3927b1edefdb4598d25670581991b",
+      "oldPath": "Packages/com.codingriver.fog-of-war/CHANGELOG.md",
+      "newPath": "Packages/com.codingriver.fogofwar/CHANGELOG.md",
+      "newGuid": "bdf8c26d6705c4f4b8049bf12505b6c0"
+    },
+    {
+      "oldGuid": "7520678ea21e2e34eae1c4d57a5f6d49",
+      "oldPath": "Packages/com.codingriver.fog-of-war/package.json",
+      "newPath": "Packages/com.codingriver.fogofwar/package.json",
+      "newGuid": "f2fba2e61045d2d4ea661b1db4d8c921"
+    },
+    {
+      "oldGuid": "a70e1aec533aacd43b99d3f908cdcf22",
+      "oldPath": "Packages/com.codingriver.fog-of-war/README.md",
+      "newPath": "Packages/com.codingriver.fogofwar/README.md",
+      "newGuid": "f7f8447291849774dbae2cfd510bf306"
+    },
+    {
+      "oldGuid": "3eb6f082db4c93743a2a345a8e211e88",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime",
+      "newGuid": "11ea26376a0ba364cbfa55663fbd92f0"
+    },
+    {
+      "oldGuid": "268bf86ede593e1458d15d6e8336659c",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Tests",
+      "newPath": "Packages/com.codingriver.fogofwar/Tests",
+      "newGuid": "09438878cafba854da000cfdb6f151a2"
+    },
+    {
+      "oldGuid": "78bd6ed161c3cc145a19b9f8fb64dacb",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/CodingRiver.FogOfWar.asmdef",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/CodingRiver.FogOfWar.asmdef",
+      "newGuid": "a77dc19adc9c95945b81ebd1070f39e4"
+    },
+    {
+      "oldGuid": "8cbbc1de9d7f092489c7e8bcc84b7246",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Effects",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Effects",
+      "newGuid": "7716320390df437498a651ac15d2ae38"
+    },
+    {
+      "oldGuid": "3163f0da4ac214548ab7d3b06de1d68f",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Mask",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Mask",
+      "newGuid": "595f850875a90e74fbb334dbbcaae92a"
+    },
+    {
+      "oldGuid": "48d18b8520259e64d99456083c8c7c64",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Materials",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Materials",
+      "newGuid": "13815b93927aa634d965848615bfd7fa"
+    },
+    {
+      "oldGuid": "60fb186482bc869499f87ef0aabf45f0",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Prefabs",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Prefabs",
+      "newGuid": "f1c925591b0f8714a946e57f438011ef"
+    },
+    {
+      "oldGuid": "cea4d5a38a584334cb5c505296e8264d",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Shaders",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Shaders",
+      "newGuid": "b700465e7ccea6441a13b8604249fa99"
+    },
+    {
+      "oldGuid": "5aaf31a592511e3408fb3bc8c20ca1a6",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Textures",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Textures",
+      "newGuid": "2023b791b6e07c045afac0e640443aa6"
+    },
+    {
+      "oldGuid": "cd4fef63ec3a3c446b7aa46dafd97f25",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Vision",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Vision",
+      "newGuid": "7ebe59257a1de6c4db2c6c771c61222b"
+    },
+    {
+      "oldGuid": "ca9b7d75a80775f4f87e55c828b2cff7",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Tests/EditMode",
+      "newPath": "Packages/com.codingriver.fogofwar/Tests/EditMode",
+      "newGuid": "f3114ecf7136bb34784695f0e172a6f1"
+    },
+    {
+      "oldGuid": "5cae0da0777fe3247b2c60e4fe8c3276",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Tests/EditMode/CodingRiver.FogOfWar.Tests.asmdef",
+      "newPath": "Packages/com.codingriver.fogofwar/Tests/EditMode/CodingRiver.FogOfWar.Tests.asmdef",
+      "newGuid": "70ef706ac97e0a445b50a5e50286ef8b"
+    },
+    {
+      "oldGuid": "9353e7930e012034ea6f1031b5fe503c",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Tests/EditMode/FogTests.cs",
+      "newPath": "Packages/com.codingriver.fogofwar/Tests/EditMode/FogOfWarRenderingTests.cs",
+      "newGuid": "edb7ce3124006d74e9f4db229f06d6fe"
+    },
+    {
+      "oldGuid": "73465fc64640ba54fa90e7827832e57e",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Effects/FogDissolveEffect.cs",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Effects/FogRevealDissolve.cs",
+      "newGuid": "7bc88cc77bfaa1643b1bfe13c06503f5"
+    },
+    {
+      "oldGuid": "1ced3f51bc1120b489f34cfb3074ada9",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Mask/FogMask.cs",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Mask/ExplorationFogMask.cs",
+      "newGuid": "91990d522ba8e3140b3a9f8466a9afb1"
+    },
+    {
+      "oldGuid": "651bde49017454e408d976d5d2c22d94",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Mask/FogMaskRenderer.cs",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Mask/ExplorationFogRenderer.cs",
+      "newGuid": "5766004599a6cac468ee7895b47b8965"
+    },
+    {
+      "oldGuid": "ac9f2bdcf6b01dd5b46d310f60ebabe9",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Materials/CityFog.mat",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Materials/CityExplorationFog.mat",
+      "newGuid": "17020f07a6b68a14e99c42ae42e1c549"
+    },
+    {
+      "oldGuid": "1ae53a13dbf0c8bd8867056a41d6ce26",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Materials/FogDissolve.mat",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Materials/FogRevealDissolve.mat",
+      "newGuid": "49c07fb342cbaf947a27262f25eb1b9b"
+    },
+    {
+      "oldGuid": "9c907aa920a23a0b28766edc03c734ab",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Materials/FogVision.mat",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Materials/DynamicVisionFog.mat",
+      "newGuid": "29a740be897ba944ba8f0fa3303665e7"
+    },
+    {
+      "oldGuid": "6544e124cd4ed32eacf72186d18ce97f",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Materials/WorldFog.mat",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Materials/WorldExplorationFog.mat",
+      "newGuid": "1daf8f4cd5bc03b429511d4548058108"
+    },
+    {
+      "oldGuid": "a8c7495906146c4ec7ae4ff658053fdd",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Prefabs/CityFog.prefab",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Prefabs/CityExplorationFog.prefab",
+      "newGuid": "6d20217f48c270342af0e34cf1a243ea"
+    },
+    {
+      "oldGuid": "716791d7f8c742e8bbb3d3671436783c",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Prefabs/FogDissolve.prefab",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Prefabs/FogRevealDissolve.prefab",
+      "newGuid": "fdb1fd6372a9c46438dcef5e4b10bdbe"
+    },
+    {
+      "oldGuid": "98884cd58f953429f0bbe25f1d6db537",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Prefabs/FogVision.prefab",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Prefabs/DynamicVisionFog.prefab",
+      "newGuid": "866d6f17e1ea9b0418ad516f3bfd4a79"
+    },
+    {
+      "oldGuid": "b3fe117d251b7f5f86bd43d38d4af2e4",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Prefabs/WorldFog.prefab",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Prefabs/WorldExplorationFog.prefab",
+      "newGuid": "ac606c07eace59749a709f6c02d80112"
+    },
+    {
+      "oldGuid": "33ae0adde0da69360b83098f4330a402",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Shaders/CityFog.shader",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Shaders/CityExplorationFog.shader",
+      "newGuid": "d5c2b8678971b77439df8580b3c96e42"
+    },
+    {
+      "oldGuid": "1e86090d0f251553a6fbba1c3021bcb7",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Shaders/DemoGround.shader",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Shaders/FogSampleGround.shader",
+      "newGuid": "855ab76e04d7402469a07e0fcc86ca5e"
+    },
+    {
+      "oldGuid": "f966ed71aebfdaa16dea2fc06796007a",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Shaders/FogDissolve.shader",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Shaders/FogRevealDissolve.shader",
+      "newGuid": "a91248c8e7981f94eb96d9dcac79f608"
+    },
+    {
+      "oldGuid": "d7bf7ded1c25b6cabef79189b2e694f9",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Shaders/FogVision.shader",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Shaders/DynamicVisionFog.shader",
+      "newGuid": "8931cfb8eae918c49907d0544d48c257"
+    },
+    {
+      "oldGuid": "1e25726163d45336a7f509e3d6e6f7ed",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Shaders/WorldFog.shader",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Shaders/WorldExplorationFog.shader",
+      "newGuid": "79da7f07f4868e24db46d4a47efaf8e5"
+    },
+    {
+      "oldGuid": "2166d7b21d3d81843449a8315ea997c3",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Textures/CloudA.tga",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Textures/FogCloudLayerA.tga",
+      "newGuid": "3ed49553d3d037c4283ae2569affefe7"
+    },
+    {
+      "oldGuid": "6588ebc5d91b162be003c913ee248549",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Textures/CloudB.tga",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Textures/FogCloudLayerB.tga",
+      "newGuid": "02ca266fa09315d4799a425b7681e00e"
+    },
+    {
+      "oldGuid": "dfaa3e8bb61bcc4489d601aedb0c4753",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Runtime/Vision/FogVisionRenderer.cs",
+      "newPath": "Packages/com.codingriver.fogofwar/Runtime/Vision/DynamicVisionRenderer.cs",
+      "newGuid": "fc8445f06158dcb4790a181cf6cc4290"
+    },
+    {
+      "oldGuid": "fcd176d9bfbad620a4756f58d58d3287",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/WorldMapFog/01_WorldMapFog.unity",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/01_WorldFogExploration/01_WorldFogExploration.unity",
+      "newGuid": "36ed7f9d01adc9d4cad601258df147ce"
+    },
+    {
+      "oldGuid": "7f9a954b7b745dc9b265b3028d279412",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/WorldMapFog/DemoSimplifiedChinese.ttf",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/01_WorldFogExploration/SampleChineseFont.ttf",
+      "newGuid": "b85f9415b51e6ca49ae0ccd0efc2a42e"
+    },
+    {
+      "oldGuid": "d8d66ed7f3e051b8996b55e7a76a454d",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/WorldMapFog/OFL.txt",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/01_WorldFogExploration/OFL.txt",
+      "newGuid": "71cb5d57a5bb60e4cadf21d5e64cbbf5"
+    },
+    {
+      "oldGuid": "2f3839f03fec8ab19757e02cde5b4c83",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/WorldMapFog/README.md",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/01_WorldFogExploration/README.md",
+      "newGuid": "9714dcadc93fb6a48a1dd1415847d353"
+    },
+    {
+      "oldGuid": "64b90f87cc6443912084f2dc14a36104",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/WorldMapFog/WorldMapFog.cs",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/01_WorldFogExploration/WorldFogExplorationDemo.cs",
+      "newGuid": "9d38d05f10deb214abef5f63d1a1a27d"
+    },
+    {
+      "oldGuid": "ff1ee209d4908f9fa2e6d3a7a4949501",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/BattleRoyaleFog/02_BattleRoyaleFog.unity",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/02_BattleRoyaleVision/02_BattleRoyaleVision.unity",
+      "newGuid": "e371858e6de9fbb4eb713ba7ef74aac5"
+    },
+    {
+      "oldGuid": "c402b7b0714a1eda43d8dba70dd8f61e",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/BattleRoyaleFog/BattleRoyaleFog.cs",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/02_BattleRoyaleVision/BattleRoyaleVisionDemo.cs",
+      "newGuid": "bf3274e47e12d48439fa334435f6e4af"
+    },
+    {
+      "oldGuid": "44bb82a89dcf53f5927a62cf46561dac",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/BattleRoyaleFog/DemoSimplifiedChinese.ttf",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/02_BattleRoyaleVision/SampleChineseFont.ttf",
+      "newGuid": "2ecd2b66d81e4be488d040f80f017f8a"
+    },
+    {
+      "oldGuid": "7526061a3dfd5ffe84d53671a956607a",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/BattleRoyaleFog/OFL.txt",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/02_BattleRoyaleVision/OFL.txt",
+      "newGuid": "4fbbe3cf2c0614646ba68b9d2f66c4f5"
+    },
+    {
+      "oldGuid": "fa12fa1008f6fbeb80df7283ec5324dd",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/BattleRoyaleFog/README.md",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/02_BattleRoyaleVision/README.md",
+      "newGuid": "50c1a7540afc5584d9433ef57b73de0d"
+    },
+    {
+      "oldGuid": "b6506c24ffe647fa67ed4e9b42ac45c0",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/CityUnlockFog/05_CityUnlockFog.unity",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/05_CityFogReveal/05_CityFogReveal.unity",
+      "newGuid": "f7ac030f4af949e41a46e70954d933d8"
+    },
+    {
+      "oldGuid": "22c73889dcc61778c5707f9d65d00628",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/CityUnlockFog/CityUnlockFog.cs",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/05_CityFogReveal/CityFogRevealDemo.cs",
+      "newGuid": "f553da24a08c68f448d2765c4e1fb2c5"
+    },
+    {
+      "oldGuid": "d56446bd584c5f3e972aaa9399d2d45f",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/CityUnlockFog/DemoSimplifiedChinese.ttf",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/05_CityFogReveal/SampleChineseFont.ttf",
+      "newGuid": "4bbfbda81344e124fa2e38c6abb79a33"
+    },
+    {
+      "oldGuid": "d56aa877c888588385802a7bd600dcbf",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/CityUnlockFog/OFL.txt",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/05_CityFogReveal/OFL.txt",
+      "newGuid": "d8b5caa84032dd749bb770b14d886b50"
+    },
+    {
+      "oldGuid": "06bc0ff0695a3ba1bba82d1f918ee518",
+      "oldPath": "Packages/com.codingriver.fog-of-war/Samples~/CityUnlockFog/README.md",
+      "newPath": "Packages/com.codingriver.fogofwar/Samples~/05_CityFogReveal/README.md",
+      "newGuid": "74e6ca8bdb5ad3c4da61d77f17235ec9"
+    }
+  ],
+  "renamedTypes": {
+    "FogMask": "ExplorationFogMask",
+    "FogMaskRenderer": "ExplorationFogRenderer",
+    "FogDissolveEffect": "FogRevealDissolve",
+    "FogVisionRenderer": "DynamicVisionRenderer",
+    "FogVisionSource": "CircularVisionSource",
+    "FogTests": "FogOfWarRenderingTests",
+    "WorldMapFog": "WorldFogExplorationDemo",
+    "BattleRoyaleFog": "BattleRoyaleVisionDemo",
+    "CityUnlockFog": "CityFogRevealDemo"
+  },
+  "renamedScenes": {
+    "01_WorldMapFog": "01_WorldFogExploration",
+    "02_BattleRoyaleFog": "02_BattleRoyaleVision",
+    "05_CityUnlockFog": "05_CityFogReveal"
+  }
+}

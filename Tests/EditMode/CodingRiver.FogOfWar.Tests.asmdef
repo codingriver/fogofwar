@@ -1,0 +1,13 @@
+{
+  "name": "CodingRiver.FogOfWar.Tests",
+  "references": [
+    "CodingRiver.FogOfWar"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}

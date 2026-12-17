@@ -1,0 +1,21 @@
+{
+  "name": "com.codingriver.fogofwar",
+  "version": "0.1.0",
+  "displayName": "CodingRiver Fog of War",
+  "author": {
+    "name": "CodingRiver"
+  },
+  "description": "Grid exploration, live circle-based vision, and reveal effects for the Built-in Render Pipeline.",
+  "unity": "2022.3",
+  "samples": [
+    {
+      "displayName": "Fog of War Samples",
+      "description": "一次导入三个中文场景，包含世界地图迷雾、大逃杀实时视野、内城开雾与溶解。",
+      "path": "Samples~"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codingriver/fogofwar.git"
+  }
+}
